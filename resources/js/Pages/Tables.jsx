@@ -213,7 +213,7 @@ export default function Tables({ tables: initialTables }) {
                         <div className="w-full">
                             <div className="w-full bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-slate-200 flex flex-col justify-start items-start overflow-hidden">
                                 <div className="w-full h-16 px-6 pt-0.5 border-b border-slate-200 inline-flex justify-between items-center">
-                                    <div className="text-neutral-800 text-2xl font-semibold" style={{fontFamily: "'Inter', 'TT Commons', sans-serif"}}>Manajemen Tabel</div>
+                                    <div className="text-neutral-800 text-2xl font-semibold" style={{fontFamily: "'Inter', 'TT Commons', sans-serif"}}>Manajemen Tables</div>
                                     <button
                                         onClick={() => handleOpenModal()}
                                         className="px-4 py-2 bg-amber-600 text-white rounded-lg hover:bg-amber-700 font-medium"

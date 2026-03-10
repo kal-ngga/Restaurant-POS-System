@@ -19,7 +19,7 @@ export default function Sidebar() {
         { href: '/transactions', label: 'Transaksi' },
         { href: '/menu-items', label: 'Catalog' },
         { href: '/categories', label: 'Categories' },
-        { href: '/tables', label: 'Tabel' },
+        { href: '/tables', label: 'Tables' },
         // { href: '/orders', label: 'Orders' },
     ]
 
