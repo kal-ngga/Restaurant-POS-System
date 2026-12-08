@@ -4,6 +4,7 @@ import CardFood from '@/Components/CardMakanan'
 import CategoryCard from '@/Components/CategoryCard'
 import Navbar from '@/Components/Navbar'
 import Cart from '@/Components/Cart'
+import ServerBadge from '@/Components/ServerBadge'
 import { router } from '@inertiajs/react'
 
 export default function Catalog({ categories = [], menuItems = [] }) {
@@ -218,6 +219,8 @@ export default function Catalog({ categories = [], menuItems = [] }) {
                     </div>
                 </div>
             )}
+
+            <ServerBadge className="mt-8 pb-6" />
         </div>
     )
 }

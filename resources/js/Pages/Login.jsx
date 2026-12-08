@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { router } from '@inertiajs/react'
+import ServerBadge from '@/Components/ServerBadge'
 
 export default function Login() {
     const [email, setEmail] = useState('')
@@ -131,6 +132,8 @@ export default function Login() {
                             Daftar di sini
                         </a>
                     </div>
+
+                <ServerBadge className="mt-2" />
             </div>
         </div>
     )

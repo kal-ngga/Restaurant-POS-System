@@ -7,6 +7,14 @@ use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CatalogController;
 use App\Http\Controllers\CartController;
 
+// Health Check endpoint for Azure Load Balancer Health Probe
+Route::get('/health', function () {
+    return response()->json([
+        'status' => 'ok',
+        'hostname' => gethostname() ?: php_uname('n'),
+    ], 200);
+})->name('health');
+
 // Public routes
 Route::get('/', [AuthController::class, 'showLogin'])->name('login');
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login.show');

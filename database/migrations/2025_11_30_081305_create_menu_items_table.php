@@ -11,16 +11,18 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('menu_items', function (Blueprint $table) {
-            $table->id();
-            $table->foreignId('category_id')->constrained('categories')->onDelete('cascade');
-            $table->string('title');
-            $table->text('image');
-            $table->string('badge')->nullable();
-            $table->decimal('price', 10, 2);
-            $table->string('unit');
-            $table->timestamps();
-        });
+        if (!Schema::hasTable('menu_items')) {
+            Schema::create('menu_items', function (Blueprint $table) {
+                $table->id();
+                $table->foreignId('category_id')->constrained('categories')->onDelete('cascade');
+                $table->string('title');
+                $table->text('image');
+                $table->string('badge')->nullable();
+                $table->decimal('price', 10, 2);
+                $table->string('unit');
+                $table->timestamps();
+            });
+        }
     }
 
     /**

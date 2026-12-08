@@ -12,6 +12,9 @@ return new class extends Migration
      */
     public function up(): void
     {
+        // Disable foreign key checks temporarily
+        DB::statement('SET FOREIGN_KEY_CHECKS=0');
+
         // Drop existing tables to ensure clean state
         Schema::dropIfExists('cart_items');
         Schema::dropIfExists('carts');
@@ -20,9 +23,6 @@ return new class extends Migration
         Schema::dropIfExists('users');
         Schema::dropIfExists('sessions');
         Schema::dropIfExists('password_reset_tokens');
-
-        // Disable foreign key checks temporarily
-        DB::statement('SET FOREIGN_KEY_CHECKS=0');
 
         // Create users table
         Schema::create('users', function (Blueprint $table) {

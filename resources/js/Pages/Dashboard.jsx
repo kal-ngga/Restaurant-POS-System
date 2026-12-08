@@ -4,6 +4,7 @@ import axios from 'axios'
 import { useEffect, useState } from 'react'
 import TransactionList from '@/Components/TransactionList'
 import { DashNav } from '@/Components/DashNav'
+import ServerBadge from '@/Components/ServerBadge'
 import { router } from '@inertiajs/react'
 import {
     LineChart,
@@ -534,6 +535,7 @@ export default function Dashboard() {
                 </div>
             )}
 
+            <ServerBadge className="mt-6 pb-4" />
         </div>
     )
 }

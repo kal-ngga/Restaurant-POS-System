@@ -38,7 +38,7 @@ class HandleInertiaRequests extends Middleware
     {
         return [
             ...parent::share($request),
-            //
+            'serverHostname' => gethostname() ?: php_uname('n'),
         ];
     }
 }
